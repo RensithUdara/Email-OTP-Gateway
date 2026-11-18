@@ -1,4 +1,3 @@
-import utils.session
 from flask import Flask, request, jsonify
 import random
 import smtplib
